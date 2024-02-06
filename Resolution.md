@@ -1,4 +1,3 @@
-# The Algorithm
 ## Source
 
 Although there are several classic algorithms for sorting numbers, for this project the algorithm  
