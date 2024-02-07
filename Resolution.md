@@ -1,8 +1,15 @@
-## Source
+## 💭 The Algorithm
 
-Although there are several classic algorithms for sorting numbers, for this project the algorithm  
-I chose was the one created by A. Yigit Ogun and described in his [blog post here](https://medium.com/@ayogun/push-swap-c1f5d2d41e97).  
-It's a simple algorithm to understand and very well explained in the referenced text.
+Although there are several classic sorting algorithms, such as Bubble Sort, Insertion Sort, Merge Sort and Quick Sort, they are not suitable for this project due to their inefficiency in minimizing the number of moves required to sort a list.  
+These algorithms can require a significant number of moves, which does not meet the constraints of the project.  
+In search of a solution, I came across A. Yigit Ogun [article](https://medium.com/@ayogun/push-swap-c1f5d2d41e97), where he explains the algorithm he created that solves the problem in a simple and exceptional way.
 
-## How it works
+Based on the explanation in this article I was able to build my project, and although I think the article explains the concept very well,  
+I'd like to document my application of the concept, which differs in some points from the original.
 
+## 🎰 How it works
+
+### 1. Input Checker
+### 2. List Builder
+### 3. Turk Algorithm
+### 4. Memory Cleaner
