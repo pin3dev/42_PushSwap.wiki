@@ -1,4 +1,4 @@
-### 2. Algorithm Theory
+### 1. Theory
 
 
 The Turkish Algorithm has a simple goal: to organize the numbers in stack A in descending order onto stack B and then bring them back to stack A, leaving it in ascending order. Here's the steps how it works:
