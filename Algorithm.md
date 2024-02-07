@@ -14,3 +14,7 @@ It evaluates which node in stack A represents the _"best case"_ by considering t
 > 🚨 Since we work with stacks, and all removal/addition can only be carried out at the top of them, we must then choose the node we want to move from one stack to the other (stack A to stack B), as well as its "destination position" (in stack B), and take them to the top before performing the push movement, and these are the movements considered for the "best case" calculation.
 
 ---
+
+
+   [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Init)  
+   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Application)  
