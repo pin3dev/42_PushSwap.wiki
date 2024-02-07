@@ -15,4 +15,4 @@ the list being made up of the abbreviations of the moves followed always by a ne
 5. At the end of the program, all memory dynamically allocated must be freed, avoiding memory leaks.
 
    [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Home)  
-   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Problem-Details)  
+   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Remarks)  
