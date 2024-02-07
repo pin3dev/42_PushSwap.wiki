@@ -3,13 +3,13 @@
 Flowcharts represent the structure of the algorithm in a visual way, outlining the sequence of steps, the decisions made throughout the process and the iterations required to achieve the defined objectives. 
 ---
 
-### 1. [Input Checker and List Builder](https://github.com/pin3dev/42_Push_Swap/wiki/Input-Checker-and-List-Builder)
+### 1. [Input Checker and List Builder](https://github.com/pin3dev/42_Push_Swap/wiki/Init)
 
   <img src="https://github.com/pin3dev/42_Push_Swap/blob/01525439113d4f254801a27cc7f416724c5a38c1/main_feat_push_swap.jpg" width="500" height="500" />
 
 ---
 
-### 2. [Algorithm](https://github.com/pin3dev/42_Push_Swap/wiki/2.-Algorithm-Theory)
+### 2. [Algorithm](https://github.com/pin3dev/42_Push_Swap/wiki/Algorithm)
 
 
 <img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/sort_cases_push_swap.jpg" width="500" height="500" />
