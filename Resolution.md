@@ -12,8 +12,7 @@ I'd like to document my application of the concept, which differs in some points
 
 ### 1. Input Checker and List Builder
 
-Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge,  
-so I used the function (which at this point is already known to all 42 École students) _"ft_split"_ from the old Libft project   
+Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge, so I used the function (which at this point is already known to all 42 École students) _"ft_split"_ from the old Libft project   
 to split an argument in several arguments (`char*` into `char**`) using space (`32`) as a divider.  
 
 After division, the arguments are traversed one by one with the aim of selecting the wrong input.  
