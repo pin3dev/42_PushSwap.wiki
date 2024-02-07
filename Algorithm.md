@@ -1,15 +1,32 @@
-### 1. Theory
+## 1. Theory
 
 
-The Turkish Algorithm has a simple goal: to organize the numbers in stack A in descending order onto stack B and then bring them back to stack A, leaving it in ascending order. Here's the steps how it works:
+The Turkish Algorithm has a simple goal: 
+>To organize the numbers in stack A in descending order onto stack B and then bring them back to stack A, leaving it in ascending order. 
 
-1. It starts by checking if stack A has more than 3 nodes.
-2. If there are more than 3 nodes, it pushes the first 2 nodes to stack B, one after the other, using the `pb` move.
+ > <img src="https://github.com/pin3dev/42_Push_Swap/blob/b02e584018bcc0e89a0b3ee5985d71879208705a/%3CTutorial%3EPushSwap/dec.gif
+" width="150" height="150" />
+
+
+Here's the steps how it works:
+
+1. It starts by checking if stack A has more than 3 nodes.  
+
+2. If there are more than 3 nodes, it pushes the first 2 nodes to stack B, one after the other, using the `pb` move.  
+
 3. With the 2 new nodes in stack B, it determines which node has the `highest` and `lowest` integer _values_, marking them as the "new maximum value" and "new minimum value" in stack B.
+
+ > <img src="https://github.com/pin3dev/42_Push_Swap/blob/3415e5cd6fbd7830b306f2e791b0609437cd0545/%3CTutorial%3EPushSwap/fst_pbs.gif" width="150" height="150" />
+
 4. Next, the algorithm goes into a loop, searching only for the _"best case"_ found by each round, until only 3 nodes remain in stack A.   
-It evaluates which node in stack A represents the _"best case"_ by considering the number of movements required in both stacks (`A` and `B`) to place the node in its correct sorted position in stack B, the _"destination position"_. The _"destination position"_ adheres to the following rules:  
-  > * _Rule 1:_ If the value of the node in stack A is _less than the minimum_ value or _greater than the current maximum_ value in stack B, it is placed on top of the node with the _highest value_ in stack B so far.  
-  > * _Rule 2:_ If the value of the node does _not follow the previous rule_, it is placed _on top_ of the node with the value _immediately lower_ than it in stack B.
+> 🚨 It evaluates which node in stack A represents the _"best case"_ by considering the number of movements required in both stacks (`A` and `B`) to place the node in its correct sorted position in stack B, the _"destination position"_. 
+
+## 2. Rules
+The _"destination position"_ adheres to the following rules:  
+ * **_Rule 1:_**  
+If the value of the node in stack A is _less than the minimum_ value or _greater than the current maximum_ value in stack B, it is placed on top of the node with the _highest value_ in stack B so far.  
+ * **_Rule 2:_**  
+If the value of the node does _not follow the previous rule_, it is placed _on top_ of the node with the value _immediately lower_ than it in stack B.
 
 > 🚨 Since we work with stacks, and all removal/addition can only be carried out at the top of them, we must then choose the node we want to move from one stack to the other (stack A to stack B), as well as its "destination position" (in stack B), and take them to the top before performing the push movement, and these are the movements considered for the "best case" calculation.
 
