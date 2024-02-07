@@ -1,19 +1,38 @@
 ## Stack Filling Order
 
-The first integer passed must be the last one inserted into stack A (first number at the top)
+> 🚨 Note that the head of the first linked list (stack A), i.e. its top, is configured to point to the first value passed through the input.  
+It's a strange approach, but one requested by the subject.  
 
-## Moviments
+```bash
+$~ ./push_swap 3 5 2 1 4
+```  
+|HEAD| 1º | 2º | 3º | 4º | 5º | Nº |
+|----|----|----|----|----|----|----|
+| ➡️  |`3` |`5` |`2` |`1` |`4` |`...`|
 
-> *Allowed use of memory:* Only two stacks are allowed (original stack A and stack supporting sort B)  
- > *Allowed moves:*
- > * Moves within stacks: swap, rotate and reverse-rotate (`sa`, `sb`, `ra`, `rb`, `rra`, `rrb`)  
- > * Moves between stacks: push (`pa`, `pb`)  
- > * Paired moves of stacks: swap, rotate and reverse-rotate (`ss`, `rr`, `rrr`)  
- > <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_push.gif" width="180" height="180" />   
- > <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_swap.gif" width="180" height="180" /> 
- > <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_rotate.gif" width="180" height="180" /> 
- > <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_reverserotate.gif" width="180" height="180" />
 
+> 🚨 Also, when moving nodes from the first list (stack A) to the second list (stack B),  
+the linked lists should be considered as stacks, only removing and adding from the top (head).
+
+|HEAD| ⤵️ |
+|----|----|
+|_top_|`3` |
+|    |`5` |
+|    |`2` |
+|    |`1` |
+|_base_|`4` |
+
+## Moviments and Stacks
+
+> 🚨 Only two stacks are allowed to use, the original stack A and stack supporting sort B.   
+> 🚨 Only internal rotational movements in the stacks and the transfer of nodes from the top between the stacks are permitted. 
+
+|STACK| swap↕️ | reverse-rotate↗️ | rotate↘️ | push➡️ |
+|-----|------|----------------|--------|------|
+|     |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_swap.gif" width="120" height="120" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_reverserotate.gif" width="120" height="120" /> |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_rotate.gif" width="120" height="120" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_push.gif" width="120" height="120" />  |
+|  A  |`sa` |`rra` |`ra` |`pa` |
+|  B  |`sb` |`rrb` |`rb` |`pb` |
+| A&B |`ss` |`rrr` |`rr` | _none_ |
 
 
    [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Problem)  
