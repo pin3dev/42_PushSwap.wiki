@@ -16,7 +16,7 @@ Here's the steps how it works:
 
  > <img src="https://github.com/pin3dev/42_Push_Swap/blob/3415e5cd6fbd7830b306f2e791b0609437cd0545/%3CTutorial%3EPushSwap/fst_pbs.gif" width="150" height="150" />
 
-4. Next, the algorithm goes into a loop, searching only for the _"best case"_ found by each round, until only 3 nodes remain in stack A.   
+4. Next, the algorithm goes into a loop, searching only for the _"best case"_ to move, found by each round, until only 3 nodes remain in stack A.   
 > 🚨 It evaluates which node in stack A represents the _"best case"_ by considering the number of movements required in both stacks (`A` and `B`) to place the node in its correct sorted position in stack B, the _"destination position"_. 
 
 ## 3. Rules
