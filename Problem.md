@@ -14,5 +14,3 @@ according to the order in which they were entered into stdin
 3. The "PushSwap" program must print out a list of instructions for the moves required for sorting,  
 the list being made up of the abbreviations of the moves followed always by a new line.
 4. The "PushSwap" program must check for input errors, such as non-integers or empty inputs.
-
-## 💭 The Algorithm
