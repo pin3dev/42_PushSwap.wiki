@@ -27,5 +27,6 @@ In order to implement the project, it is essential to have
 solid knowledge of the following subjects:
 * Arrays
 * Pointers
-* Linked List (Simple or Circular)
+* Linked List (Simple or Circular)  
 
+   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Problem)  
