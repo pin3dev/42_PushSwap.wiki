@@ -3,9 +3,11 @@
 > 🚨 Note that the head of the first linked list (stack A), i.e. its top, is configured to point to the first value passed through the input.  
 It's a strange approach, but one requested by the subject.  
 
+Input example:
 ```bash
 $~ ./push_swap 3 5 2 1 4
 ```  
+Linked list order:
 |HEAD| 1º | 2º | 3º | 4º | 5º | Nº |
 |----|----|----|----|----|----|----|
 | ➡️  |`3` |`5` |`2` |`1` |`4` |`...`|
@@ -13,6 +15,8 @@ $~ ./push_swap 3 5 2 1 4
 
 > 🚨 Also, when moving nodes from the first list (stack A) to the second list (stack B),  
 the linked lists should be considered as stacks, only removing and adding from the top (head).
+
+Stack display:
 
 |HEAD| ⤵️ |
 |----|----|
