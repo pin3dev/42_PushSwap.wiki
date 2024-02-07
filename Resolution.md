@@ -13,8 +13,7 @@ I'd like to document my application of the concept, which differs in some points
 
 ### 1. Input Checker and List Builder
 
-Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge, so I used the function (which at this point is already known to all 42 École students) _"ft_split"_ from the old Libft project   
-to split an argument in several arguments (`char*` into `char**`) using space (`32`) as a divider.  
+Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge, so I used the function (which at this point is already known to all 42 École students) _"ft_split"_ from the old Libft project to split an argument in several arguments (`char*` into `char**`) using space (`32`) as a divider.  
 
 After division, the arguments are traversed one by one with the aim of selecting the wrong input.  
 Finally, the args are transformed (`char*` into `int`) through the function, also from Libft, _"ft_atoi"_,  
@@ -33,7 +32,7 @@ It is a strange approach, but requested by the subject.
 </details>
 
 
-### 2. Turk Algorithm
+### 2. Algorithm Theory
 
 
 The Turkish Algorithm has a simple goal: to organize the numbers in stack A in descending order onto stack B and then bring them back to stack A, leaving it in ascending order. Here's the steps how it works:
@@ -48,7 +47,7 @@ It evaluates which node in stack A represents the _"best case"_ by considering t
 
 > 🚨 Since we work with stacks, and all removal/addition can only be carried out at the top of them, we must then choose the node we want to move from one stack to the other (stack A to stack B), as well as its "destination position" (in stack B), and take them to the top before performing the push movement, and these are the movements considered for the "best case" calculation.
 
-### ⌨️ Applied
+### ⌨️ Algorithm Applied
 
 <details>
   <summary><h3>🗺️ Flowchart (Algorithm) </h3></summary>
