@@ -19,7 +19,7 @@ After division, the arguments are traversed one by one with the aim of selecting
 Finally, the args are transformed (`char*` into `int`) through the function, also from Libft, _"ft_atoi"_,  
 and stored, one by one, as nodes in the linked list (_stack A_) by the bonus Libft function, _"ft_lstadd_back"_. 
 
-Initially the second linked list (_stack B_) is composed only of the head that points to NULL, making it an empty stack.
+Initially the second linked list (_stack B_) is composed only of the head that points to `NULL`, making it an empty stack.
 
 > 🚨 Note that the _head_ of the first list (stack A), that is, its top, is configured to point to the first integer passed as a parameter.  
 It is a strange approach, but requested by the subject.  
