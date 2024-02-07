@@ -5,7 +5,7 @@ The Turkish Algorithm has a simple goal:
 >To organize the numbers in stack A in descending order onto stack B and then bring them back to stack A, leaving it in ascending order. 
 <img src="https://github.com/pin3dev/42_Push_Swap/blob/b02e584018bcc0e89a0b3ee5985d71879208705a/%3CTutorial%3EPushSwap/dec.gif" width="150" height="150" />
 
-
+## 2. Steps
 Here's the steps how it works:
 
 1. It starts by checking if stack A has more than 3 nodes.  
@@ -19,7 +19,7 @@ Here's the steps how it works:
 4. Next, the algorithm goes into a loop, searching only for the _"best case"_ found by each round, until only 3 nodes remain in stack A.   
 > 🚨 It evaluates which node in stack A represents the _"best case"_ by considering the number of movements required in both stacks (`A` and `B`) to place the node in its correct sorted position in stack B, the _"destination position"_. 
 
-## 2. Rules
+## 3. Rules
 The _"destination position"_ adheres to the following rules:  
  * **_Rule 1:_**  
 If the value of the node in stack A is _less than the minimum_ value or _greater than the current maximum_ value in stack B, it is placed on top of the node with the _highest value_ in stack B so far.  
