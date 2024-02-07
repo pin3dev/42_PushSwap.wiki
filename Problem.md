@@ -5,7 +5,7 @@ PushSwap's construction parameters and objectives are as follows:
 
 1. Receive a list of integers that fills stack A, according to the order in which they were entered into stdin  
 
-2. Sort all elements in stack A in ascending order, using as few moves as possible  
+2. Sort all elements in stack A in ascending order, using as few moves as possible and stack B, if necessary.  
   
 3. The program must print out a list of instructions for the moves required for sorting,  
 the list being made up of the abbreviations of the moves followed always by a new line.
