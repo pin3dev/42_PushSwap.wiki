@@ -11,6 +11,8 @@ I'd like to document my application of the concept, which differs in some points
 
 ## 🎰 How it works
 
+---
+
 ### 1. Input Checker and List Builder
 
 Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge, so I used the function (which at this point is already known to all 42 École students) _"ft_split"_ from the old Libft project to split an argument in several arguments (`char*` into `char**`) using space (`32`) as a divider.  
@@ -27,10 +29,11 @@ It is a strange approach, but requested by the subject.
 
 
 <details>
-  <summary><h3>🗺️ Flowchart (Main) </h3></summary>
+  <summary><h5>🗺️ Flowchart (Main) </h5></summary>
   <img src="https://github.com/pin3dev/42_Push_Swap/blob/01525439113d4f254801a27cc7f416724c5a38c1/main_feat_push_swap.jpg" width="900" height="900" />
 </details>
 
+---
 
 ### 2. Algorithm Theory
 
@@ -47,11 +50,15 @@ It evaluates which node in stack A represents the _"best case"_ by considering t
 
 > 🚨 Since we work with stacks, and all removal/addition can only be carried out at the top of them, we must then choose the node we want to move from one stack to the other (stack A to stack B), as well as its "destination position" (in stack B), and take them to the top before performing the push movement, and these are the movements considered for the "best case" calculation.
 
-### ⌨️ Algorithm Applied
+---
+
+### 3. Algorithm Applied
 
 <details>
-  <summary><h3>🗺️ Flowchart (Algorithm) </h3></summary>
+  <summary><h5>🗺️ Flowchart (Algorithm) </h5></summary>
   <img src="https://github.com/pin3dev/42_Push_Swap/blob/827b28320fd0fec5cf0c3a270c7d2868950e9d14/%3CTutorial%3EPushSwap/big_sort_push_swap.jpg" width="900" height="900" />
 </details>
+
+---
 
 ### 3. Memory Cleaner
