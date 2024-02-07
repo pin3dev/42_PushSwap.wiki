@@ -34,6 +34,5 @@ the linked lists should be considered as stacks, only removing and adding from t
 |  B  |`sb` |`rrb` |`rb` |`pb` |
 | A&B |`ss` |`rrr` |`rr` | _none_ |
 
-
    [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Problem)  
    [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Resolution)  
