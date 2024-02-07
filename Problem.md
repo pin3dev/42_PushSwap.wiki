@@ -17,7 +17,7 @@ according to the order in which they were entered into stdin
 <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_reverserotate.gif" width="200" height="200" />  
   
 
-3. The "PushSwap" program must print out a list of instructions for the moves required for sorting,  
+3. The program must print out a list of instructions for the moves required for sorting,  
 the list being made up of the abbreviations of the moves followed always by a new line.
-4. The "PushSwap" program must check for input errors, such as non-integers or empty inputs.
+4. The program must check for input errors, such as non-integers or empty inputs.
 5. At the end of the program, all memory dynamically allocated must be freed, avoiding memory leaks.
