@@ -13,3 +13,8 @@ The first integer passed must be the last one inserted into stack A (first numbe
  > <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_swap.gif" width="180" height="180" /> 
  > <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_rotate.gif" width="180" height="180" /> 
  > <img src="https://github.com/pin3dev/42_Push_Swap/blob/94dfd033843aa6def89e3909df70255373530c65/%3CTutorial%3EPushSwap/general_reverserotate.gif" width="180" height="180" />
+
+
+
+   [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Problem)  
+   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Resolution)  
