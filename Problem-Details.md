@@ -29,7 +29,7 @@ the linked lists should be considered as stacks, only removing and adding from t
 
 |STACK| swap↕️ | reverse-rotate↗️ | rotate↘️ | push➡️ |
 |-----|------|----------------|--------|------|
-|     |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_swap.gif" width="120" height="120" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_reverserotate.gif" width="120" height="120" /> |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_rotate.gif" width="120" height="120" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_push.gif" width="120" height="120" />  |
+|     |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_swap.gif" width="180" height="180" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_reverserotate.gif" width="180" height="180" /> |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_rotate.gif" width="180" height="180" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_push.gif" width="180" height="180" />  |
 |  A  |`sa` |`rra` |`ra` |`pa` |
 |  B  |`sb` |`rrb` |`rb` |`pb` |
 | A&B |`ss` |`rrr` |`rr` | _none_ |
