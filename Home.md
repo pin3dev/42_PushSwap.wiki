@@ -1,4 +1,4 @@
-## Introduction
+## 🔖 Introduction
 
 <!--
 > 🇧🇷  
@@ -8,14 +8,14 @@ O projeto PushSwap é inspirado em teorias de ordenação e estruturas de dados,
 The PushSwap project is inspired by sorting theories and data structures such as Bubble Sort, Insertion Sort, Merge Sort and Quick Sort.  
 Its goal is to adapt to the constraints imposed by the problem of achieving maximum efficiency in the sorting of elements using a limited set of predefined moves, which include position swaps between elements and manipulations of the stacks.
 
-## Programming language && Norms
+## ⭕ Programming language && Norms
 <!--
 > 🇧🇷  
 O projeto foi desenvolvido na linguagem de programação C, em conformidade com as diretrizes estabelecidas pelo documento Norme.
 -->
 The project was developed in the C programming language, in accordance with the guidelines established by the [Norme](https://github.com/MagicHatJo/-42-Norm/blob/master/norme.en.pdf) document.
 
-## Pre-requisites
+## ⚠️ Pre-requisites
 <!--
 > 🇧🇷  
 Para implementação do projeto é essencial conhecimentos sólidos dos assuntos a seguir:
