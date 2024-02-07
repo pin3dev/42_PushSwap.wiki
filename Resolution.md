@@ -9,5 +9,5 @@ Based on the explanation in this article I was able to build my project, and alt
 I'd like to document my application of the concept, which differs in some points from the original.
 
 
-   [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Problem-Details)  
-   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/) 
+   [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Remarks)  
+   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Init) 
