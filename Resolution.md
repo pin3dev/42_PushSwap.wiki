@@ -1,4 +1,4 @@
-## 💭 The Algorithm
+## 💭 The Logic
 
 Although there are several classic sorting algorithms, such as Bubble Sort, Insertion Sort, Merge Sort and Quick Sort, they are not suitable for this project due to their inefficiency in minimizing the number of moves required to sort a list.  
 
