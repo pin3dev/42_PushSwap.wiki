@@ -2,7 +2,7 @@
 
 
 The Turkish Algorithm has a simple goal: 
->To organize the numbers in stack A in descending order onto stack B and then bring them back to stack A, leaving it in ascending order. 
+>To organize the numbers in stack A, push it in descending order into stack B (`pb`) and then bring them back to stack A, leaving it in ascending order. 
 <img src="https://github.com/pin3dev/42_Push_Swap/blob/b02e584018bcc0e89a0b3ee5985d71879208705a/%3CTutorial%3EPushSwap/dec.gif" width="150" height="150" />
 
 ## 2. Steps
