@@ -41,13 +41,14 @@ As already mentioned, for ordering up to 3 nodes it is not necessary to use stac
 
  * **_Case 3:_**  
 
-## 5. Gran Finale
+## 5. Grand Finale
 
-To return from stack B to stack A (`pa`) the logic is partially the same, avoiding finding the best case of movement, just moving the number from the top of stack B to its “destination position” on stack A.  
+To return from stack B to stack A (`pa`), it’s just moving the number from the top of stack B to its “destination position” on stack A.  
 
 > 🚨 It is important to mention that when returning with nodes from stack B to stack A, the entire “destination position” logic is inverted, with the number always positioned at the top of the number immediately greater than it.  
 
-> 🚨 Checking the minimum and maximum values ​​of the stacks are dispensed with in this part of the algorithm
+> 🚨 Checking the minimum and maximum values ​​of the stacks are dispensed, also as the “best case”, with in this part of the algorithm
+
 ---
 
 
