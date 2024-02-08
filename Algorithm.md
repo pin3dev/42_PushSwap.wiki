@@ -55,5 +55,5 @@ To return from stack B to stack A (`pa`), it’s just moving the number from the
 ---
 
 
-   [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Init)  
+   [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Resolution)  
    [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Application)  
