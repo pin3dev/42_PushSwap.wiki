@@ -8,11 +8,6 @@ and stored, one by one, as nodes in the linked list (_stack A_) by the bonus Lib
 
 Initially the second linked list (_stack B_) is composed only of the head that points to `NULL`, making it an empty stack.
 
-> 🚨 Note that the _head_ of the first list (stack A), that is, its top, is configured to point to the first integer passed as a parameter.  
-It is a strange approach, but requested by the subject.  
-> 🚨 As we move nodes from stack A to stack B, the items should be considered as a stack, just removing and adding from the top.  
-
-
 
    [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Resolution)  
    [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Algorithm)  
