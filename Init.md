@@ -1,12 +1,18 @@
 ### 1. Input Checker and List Builder
 
-Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge, so I used the function (which at this point is already known to all 42 École students) _"ft_split"_ from the old Libft project to split an argument in several arguments (`char*` into `char**`) using space (`32`) as a divider.  
+> Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge, so I used functions which at this point is already known to all 42 École students. 
 
-After division, the arguments are traversed one by one with the aim of selecting the wrong input.  
-Finally, the args are transformed (`char*` into `int`) through the function, also from Libft, _"ft_atoi"_,  
-and stored, one by one, as nodes in the linked list (_stack A_) by the bonus Libft function, _"ft_lstadd_back"_. 
+## Input Single String
 
-Initially the second linked list (_stack B_) is composed only of the head that points to `NULL`, making it an empty stack.
+1. Take the `char*` and divide it into multiple `char*` by using _"ft_split"_, define by divider one `space`   
+
+2. After division, the arguments are traversed one by one with the aim of selecting the wrong input.    
+
+3. Using the _"ft_atoi"_, the args are transformed (`char*` into `int`)  
+
+4. Finally, stored, one by one of `int` values in nodes, with the _"ft_lstadd_back"_, composing the linked list (_stack A_).
+
+> Initially the second linked list (_stack B_) is composed only of the head that points to `NULL`, making it an empty stack.
 
 
    [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Resolution)  
