@@ -26,10 +26,13 @@ The _"destination position"_ adheres to the following rules:
  * **_Rule 1:_**  
 If the value of the node in stack A is _less than the minimum_ value or _greater than the current maximum_ value in stack B, it is placed on top of the node with the _highest value_ in stack B so far.  
  * **_Rule 2:_**  
-If the value of the node does _not follow the previous rule_, it is placed _on top_ of the node with the value _immediately lower_ than it in stack B.
+If the value of the node does _not follow the previous rule_, it is placed _on top_ of the node with the value _immediately lower_ than it in stack B.  
 
-> 🚨 Since we work with stacks, and all removal/addition can only be carried out at the top of them, we must then choose the node we want to move from one stack to the other (stack A to stack B), as well as its "destination position" (in stack B), and take them to the top before performing the push movement, and these are the movements considered for the "best case" calculation.
+The “best case” adheres to the following rules:
 
+ * **_Rule 1:_**  
+The “best case” will always be the node in stack A with a value that requires fewer moves from stack A to take it to its top and from stack B to take the “destination position” node to its top as well.  
+> 🚨 Accounting for isolated or joint moves.
 
 ## 4. Sort 3
 
