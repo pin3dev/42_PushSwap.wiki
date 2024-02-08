@@ -9,4 +9,4 @@ Based on the explanation in this article I was able to build my project, and alt
 
 
    [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Remarks)  
-   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Init) 
+   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Algorithm) 
