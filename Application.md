@@ -1,25 +1,27 @@
 ## 2.Algorithm Applied
 
-### 1. Input Checker and List Builder
+### 1. List Builder
 
-> ℹ️ Although it is not supposed to deal with inputs in single strings, implementing this was not a big challenge, so I used functions which at this point is already known to all 42 École students. 
+> ℹ️ The following steps must be executed argument by argument in sequence. 
 
-   1.1. Take the `char*` and divide it into multiple `char*` by using _"ft_split"_, define by divider one `space`   
+* **_Step 1:_**  
+Using `ft_atoi`, it transforms the arguments (`char*` into `int`).   
+* **_Step 2:_**  
+Creates a node storing the integer value.
+* **_Step 3:_**  
+Finally, adds the node to the end of the linked list (stack A).  
 
-   1.2. After division, the arguments are traversed one by one with the aim of selecting the wrong input.    
-
-   1.3. Using the _"ft_atoi"_, the args are transformed (`char*` into `int`)  
-
-   1.4. Finally, stored, one by one of `int` values in nodes, with the _"ft_lstadd_back"_, composing the linked list (_stack A_).
+> 🚨 Although it is not supposed to deal with inputs in single strings (like `"3 -1 2 10 0"`), implementing this was not a big challenge, you just need to add the initial steps of checking the number of args, and use `ft_split` to split into several arguments.  
 
 > 🚨 Initially the second linked list (_stack B_) is composed only of the head that points to `NULL`, making it an empty stack.
 
 ### 2. Content Checkers
 > ℹ️ Once the linked list has been created, it is traversed node by node, checking that the values comply with certain rules 
- 
-   2.1. Checks if there are any repeated integer values in stack A, using the _"ft_check_doubles"_.  
 
-   2.2. Checks if stack A is already sorted, using the _"ft_check_sorted"_.  
+* **_Step 1:_**  
+Checks if there are any repeated integer values in stack A, using the _"ft_check_doubles"_.  
+* **_Step 2:_**  
+Checks if stack A is already sorted, using the _"ft_check_sorted"_.  
 
 ### 3. Sort Type Classifier
 > ℹ️ Checks the size of the stack to classify the best sorting type.  
