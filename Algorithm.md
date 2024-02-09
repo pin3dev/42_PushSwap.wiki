@@ -51,11 +51,11 @@ The “best case” will always be the node in stack A with a value that require
 
 > ℹ️ As already mentioned, for ordering up to 3 nodes it is not necessary to use stack B, with only internal rotation and swap movements being effective in all cases.
 
- * **_Case 1:_**  
-
- * **_Case 2:_**  
-
- * **_Case 3:_**  
+| case 1 | case 2 | case 3 | case 4 | case 5 |
+|:------:|:------:|:------:|:------:|:------:|
+|  `acb` |  `bac` |  `bca` |  `cab` |  `cba` |
+| `1`,`3`,`2` | `2`,`1`,`3` | `2`,`3`,`1` | `3`,`1`,`2` | `3`,`2`,`1` |
+| `swap`+`rot` | `swap` | `revrot` | `rot` | `swap`+`revrot` |
 
 ## 3. Returning Ordination 
 
