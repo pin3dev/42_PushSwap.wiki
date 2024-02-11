@@ -78,7 +78,7 @@ It is the value in integer of moves required, in both stacks,  to the transfer a
 > 🚨 In order to optimize the algorithm, the transfer and destination nodes are evaluated for having the same direction of movement, so that the stacks are moved together; if this is the case, the value of the `largest` is assigned as the "Total_Mov". Otherwise, the value assigned will be the `sum` of the individual movements of the two nodes.  
 
 <p align="center">
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/77a7d525396eeb55ff524e0ab07f6a8310fdfc04/%3CTutorial%3EPushSwap/big_sort_.gif" width="392.8" height="960" />
+  <img src="https://github.com/pin3dev/42_Push_Swap/blob/d11ebe248fc083b2bd656ca237775edc0ea3aa7b/%3CTutorial%3EPushSwap/big_sort_.gif" width="392.8" height="960" />
 </p>
 
 
