@@ -48,11 +48,11 @@ Next, the algorithm goes into a loop, searching only for the `best case` to move
 
 
    ### 2.1. Rules
-> ℹ️ Some features have been added for the algorithm to run, and will be explained in the future, but these features depend on the concept of sorting the stack B, which follows two possible rules to determine the destination (`Dest_Position`) of the node to be transferred (stack A) in the stack B.  
+> ℹ️ Some features have been added for the algorithm to run, and will be explained in the future, but these features depend on the concept of sorting the stack B, which follows two possible rules to determine the destination (`Dest_Position`) of the node to be transferred (stack A) into stack B.  
 
 The "Dest_Position" rules:  
  * **_Rule 1:_**  
-If the value of the node in stack A is less than the minimum value (`node < min`) or greater than the current maximum value in stack B (`node > max`), it is placed on `top` of the node with the highest value in stack B so far (on top of `max`).  
+If the value of the node to be transferred (stack A) is less than the minimum value (`node < min`) or greater than the current maximum value in stack B (`node > max`), it is placed on `top` of the node with the `highest` value in stack B so far.  
  * **_Rule 2:_**  
 If the value of the node does _not follow the previous rule_, it is placed on `top` of the node with the value `immediately lower` than it in stack B.  
 
