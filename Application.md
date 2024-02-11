@@ -39,14 +39,14 @@ Checks if stack A is already sorted, using the _"ft_check_sorted"_.
 > ℹ️ I used some features to store important data in the nodes that will automatically determine how the algorithm should run
 
 * **_Feat 1: Index_**  
-Ordered sequence of integers starting at `0` spaced one by one up to `N`, referring to the position of the node in the stack, with `0` being the top and `N` the bottom. Important for future "mov_orientation" calculations.  
+Ordered sequence of integers starting at `0` spaced one by one up to `N`, referring to the position of the node in the stack, with `0` being the top and `N` the bottom. Important for the next feats calculations.  
 
 <p align="center">
   <img src="https://github.com/pin3dev/42_Push_Swap/blob/3cfc09293c6166893dc1013e9399fdcfa811c7b9/%3CTutorial%3EPushSwap/feat_1.jpg" width="300" height="300" />
 </p>
 
 * **_Feat 2: Mov_**  
-Integer value that determines the shortest distance (in moves) are needed to move the node to the top of the stack.  
+Integer value that determines the smallest number of moves required to move the node to the top of its own stack.  
 
 <p align="center">
   <img src="https://github.com/pin3dev/42_Push_Swap/blob/3cfc09293c6166893dc1013e9399fdcfa811c7b9/%3CTutorial%3EPushSwap/feat_2.jpg" width="300" height="300" />
@@ -56,7 +56,7 @@ Integer value that determines the shortest distance (in moves) are needed to mov
 > 🚨 Since the top has `index 0`, for nodes in the _first half_ of the stack the number of moves is their own index (to up moves), and for the rest, it will be the size of the stack minus its index (to down moves). 
 
 * **_Feat 3: Mov_Orientation_**  
-Binary value resulting from calculating the shortest distance (in moves) from this node to the top of the stack, with `0` being assigned for `up` moves (`rotation`), and `1` being assigned for `down` moves (`revrot`).  
+Binary value that determines the orientation of the moves required from this node to the top of the stack, with `0` being assigned for `up/rotation` moves, and `1` being assigned for `down/revrot` moves.  
 
 
 <p align="center">
@@ -64,7 +64,7 @@ Binary value resulting from calculating the shortest distance (in moves) from th
 </p>
 
 * **_Feat 4: Total_Mov_**  
-It is the value in integer of moves required, in both stacks, so that the node to be transferred between stacks (`stack A`), and also the destination node (`stack B`), can be moved to the top of their own stacks.
+It is the value in integer of moves required, in both stacks,  to the transfer and destination nodes to the top of their own stacks.  
 
 
 <p align="center">
@@ -75,7 +75,7 @@ It is the value in integer of moves required, in both stacks, so that the node t
   <img src="https://github.com/pin3dev/42_Push_Swap/blob/3cfc09293c6166893dc1013e9399fdcfa811c7b9/%3CTutorial%3EPushSwap/feat_4_3.jpg" width="300" height="300" />
 </p>
 
-> 🚨 In order to optimize the algorithm, the transfer and destination nodes are evaluated for having the same direction of movement, so that the stacks are moved together; if this is the case, the value of the largest is assigned as the "Total_Mov". Otherwise, this is the sum of the individual movements of the two nodes. 
+> 🚨 In order to optimize the algorithm, the transfer and destination nodes are evaluated for having the same direction of movement, so that the stacks are moved together; if this is the case, the value of the `largest` is assigned as the "Total_Mov". Otherwise, the value assigned will be the `sum` of the individual movements of the two nodes.  
 
 <!--
 * **_Dest_Place_**  
