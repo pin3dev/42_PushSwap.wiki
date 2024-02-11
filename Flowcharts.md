@@ -1,5 +1,5 @@
 ## 🎰 How it works
-> Here are some general flowcharts showing the names of the functions and documents used in this project, making it easier to visualize the subsequent explanation.  
+> Below are some general flowcharts showing the names of the functions and documents used in this project.  
 Flowcharts represent the structure of the algorithm in a visual way, outlining the sequence of steps, the decisions made throughout the process and the iterations required to achieve the defined objectives. 
 ---
 
