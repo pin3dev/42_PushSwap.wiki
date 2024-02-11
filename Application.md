@@ -1,4 +1,4 @@
-## 2.Algorithm Applied
+## Algorithm Applied
 
 ### 1. List Builder
 
