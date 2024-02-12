@@ -61,7 +61,9 @@ If the value of the node does _not follow the previous rule_, it is placed on `t
 > ℹ️ To return from stack B to stack A (`pa`), it’s just moving the number from the `top` of stack B to its `Dest_Position` on stack A.    
 It is important to mention that the entire `Dest_Position` logic is inverted, with the number always positioned at the top of the number `immediately greater` than it.  
 
-> 🚨 Checking the minimum and maximum values ​​of the stacks, also as the “best case”, are dispensed with in this part of the algorithm.
+> 🚨 Checking the “best case”, are dispensed with in this part of the algorithm.  
+
+> ℹ️ Once all the nodes are back in stack A, find the min value, and according to the settings of the features (`Mov` and `Mov_Orientation`) rotate stack A until the node with this value is at the top.  
 
 ---
 
