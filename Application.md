@@ -1,5 +1,8 @@
 ## Algorithm Applied
 
+> Below is an explanation of the features for automating the algorithm,  
+to see flowcharts and animations of how the code works click [here](https://github.com/pin3dev/42_Push_Swap/wiki/Flowcharts).
+
 ### 1. List Builder
 
 > ℹ️ The following steps must be executed argument by argument in sequence. 
