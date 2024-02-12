@@ -90,4 +90,4 @@ It is a pointer to the node in another stack (stack B) which will be the intende
 
 
    [⏮️ *Previous*](https://github.com/pin3dev/42_Push_Swap/wiki/Algorithm)  
-   [*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Memory)  
+   <!--[*Next* ⏭️](https://github.com/pin3dev/42_Push_Swap/wiki/Memory)  -->
