@@ -4,7 +4,7 @@ The Turkish Algorithm has a simple goal:
 > ℹ️ To organize the numbers in stack A, push it in descending order into stack B (`pb`) and then bring them back to stack A, leaving it in ascending order (`pa`).  
  
 <p align="center">
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/b02e584018bcc0e89a0b3ee5985d71879208705a/%3CTutorial%3EPushSwap/dec.gif" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/dec.gif" width="300" height="300" />
 </p>
 
 
@@ -42,7 +42,7 @@ Next, the algorithm goes into a loop, searching only for the `best case` to move
 
 
 <p align="center">
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/3415e5cd6fbd7830b306f2e791b0609437cd0545/%3CTutorial%3EPushSwap/fst_pbs.gif" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/fst_pbs.gif" width="300" height="300" />
 </p>
 
 
