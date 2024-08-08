@@ -32,7 +32,7 @@ Stack display:
 
 |STACK| swap↕️ | reverse-rotate↗️ | rotate↘️ | push➡️ |
 |-----|------|----------------|--------|------|
-|     |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_swap.gif" width="250" height="250" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_reverserotate.gif" width="250" height="250" /> |<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_rotate.gif" width="250" height="250" />|<img src="https://github.com/pin3dev/42_Push_Swap/blob/1631d88f545443ae744824cf0fe2e0b0440d7f15/%3CTutorial%3EPushSwap/general_push.gif" width="250" height="250" />  |
+|     |<img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/general_swap.gif" width="250" height="250" />|<img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/general_reverserotate.gif" width="250" height="250" /> |<img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/general_rotate.gif" width="250" height="250" />|<img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/general_push.gif" width="250" height="250" />  |
 |  A  |`sa` |`rra` |`ra` |`pa` |
 |  B  |`sb` |`rrb` |`rb` |`pb` |
 | A&B |`ss` |`rrr` |`rr` | _none_ |
