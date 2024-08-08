@@ -45,14 +45,14 @@ Checks if stack A is already sorted, using the _"ft_check_sorted"_.
 Ordered sequence of integers starting at `0` spaced one by one up to `N`, referring to the position of the node in the stack, with `0` being the top and `N` the bottom. Important for the next feats calculations.  
 
 <p align="center">
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/7a72150269ef016c80b7e33d60e8fc642488c6cd/%3CTutorial%3EPushSwap/feat_1.jpg" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/feat_1.jpg" width="300" height="300" />
 </p>
 
 * **_Feat 2: Mov_**  
 Integer value that determines the smallest number of moves required to move the node to the top of its own stack.  
 
 <p align="center">
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/7a72150269ef016c80b7e33d60e8fc642488c6cd/%3CTutorial%3EPushSwap/feat_2.jpg" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/feat_2.jpg" width="300" height="300" />
 </p>
 
 
@@ -63,7 +63,7 @@ Binary value that determines the orientation of the moves required from this nod
 
 
 <p align="center">
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/7a72150269ef016c80b7e33d60e8fc642488c6cd/%3CTutorial%3EPushSwap/feat_3.jpg" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/feat_3.jpg" width="300" height="300" />
 </p>
 
 * **_Feat 4: Total_Mov_**  
@@ -71,11 +71,11 @@ It is the value in integer of moves required, in both stacks,  to the transfer a
 
 
 <p align="center">
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/7a72150269ef016c80b7e33d60e8fc642488c6cd/%3CTutorial%3EPushSwap/feat_4_1.jpg" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/feat_4_1.jpg" width="300" height="300" />
 
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/7a72150269ef016c80b7e33d60e8fc642488c6cd/%3CTutorial%3EPushSwap/feat_4_2.jpg" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/feat_4_2.jpg" width="300" height="300" />
 
-  <img src="https://github.com/pin3dev/42_Push_Swap/blob/7a72150269ef016c80b7e33d60e8fc642488c6cd/%3CTutorial%3EPushSwap/feat_4_3.jpg" width="300" height="300" />
+  <img src="https://github.com/pin3dev/42_Cursus/blob/a708c0de6d3fdc729bb720318b5d35bdaa9551c0/assets/PushSwap/Tutorial/feat_4_3.jpg" width="300" height="300" />
 </p>
 
 > 🚨 In order to optimize the algorithm, the transfer and destination nodes are evaluated for having the same direction of movement, so that the stacks are moved together; if this is the case, the value of the `largest` is assigned as the "Total_Mov". Otherwise, the value assigned will be the `sum` of the individual movements of the two nodes.  
