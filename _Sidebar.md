@@ -1,3 +1,10 @@
 - Intro
   - [[Home]]
-  - [[Subject]]
+  - [[Problem]]
+    - [[Remarks]]
+- Theoretical Tutorial
+  - [[Algorithm]]
+- Practical Tutorial
+  - [[Application]]
+  - [[Memory]]
+  - [[Flowcharts]]
