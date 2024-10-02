@@ -10,7 +10,7 @@ This project is part of the 42 curriculum and focuses on algorithmic problem-sol
 ## Directory Tree
 
 <pre>
-/push_swap
+/pushswap
 │
 ├── /inc
 │   └── push_swap.h
