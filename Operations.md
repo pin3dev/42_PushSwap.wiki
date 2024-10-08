@@ -87,3 +87,10 @@ push(&stack_a, &stack_b);
 // stack_a: 7 -> 4 -> 2 -> 5 -> NULL
 // stack_b: 9 -> NULL
 ```
+
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Main"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/">Next ➡️ </a>
+</p>
