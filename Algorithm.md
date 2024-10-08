@@ -197,3 +197,118 @@ mv_node_to_top_ab(node_a, node_b, &stack_a, &stack_b);
 #### **Specifics:**
 
 > - If both nodes share the same movement orientation, the function performs simultaneous rotations (`rr()` for upward, `rrr()` for downward) to move them to the top of their respective stacks.
+
+# Back
+---
+
+## `mv_node_to_top_b`
+
+> Moves a node to the top of stack B:  
+This function moves a specified node from stack B to the top, based on its movement orientation (`mov_orientation`). It uses either rotation (`rb()`) or reverse rotation (`rrb()`) depending on the required direction.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `void mv_node_to_top_b(t_stack *node_b, t_stack **stack_b);`                                         |
+| **Parameters** | `node_b`: The node in stack B to be moved to the top.  
+|                | `stack_b`: A pointer to stack B.                                                                     |
+| **Return**     | None                                                                                                 |
+
+#### **Usage Example:**
+
+```c
+// Initial stack B: 9 -> 5 -> 7 -> 2(mov=1, orientation=1) -> NULL
+mv_node_to_top_b(node_b, &stack_b);
+// After 1 reverse rotation (rrb):
+// stack B becomes: 2 -> 9 -> 5 -> 7 -> NULL
+```
+
+#### **Specifics:**
+
+> - Repeatedly rotates or reverse rotates the stack until the node reaches the top, decreasing the `mov` value with each operation.
+
+---
+
+## `fit_between`
+
+> Finds the right position to insert a node into the destination stack:  
+This function determines the optimal position for a node (`src`) to be inserted into the destination stack (`dest`), ensuring that the stack remains ordered.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `t_stack *fit_between(t_stack *src, t_stack **dest);`                                                |
+| **Parameters** | `src`: The node from the source stack to be inserted.  
+|                | `dest`: A pointer to the destination stack.                                                          |
+| **Return**     | A pointer to the node in the destination stack that represents the ideal insertion point.             |
+
+#### **Usage Example:**
+
+```c
+// Initial source node: content = 4
+// Destination stack: 2 -> 5 -> 8 -> NULL
+t_stack *place = fit_between(src_node, &stack_b); 
+// The function identifies node with content = 5 as the best place for insertion.
+```
+
+#### **Specifics:**
+
+> - The function first checks for boundary conditions (min/max values) and iterates through the destination stack to find the most suitable insertion point.
+
+---
+
+## `rotate_to_finish`
+
+> Rotates stack A to bring the smallest node to the top, completing the sorting process:  
+This function rotates stack A to move the node with the smallest value to the top, finalizing the sorting process after all other elements have been moved to stack A.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `void rotate_to_finish(t_stack **stack_a, t_stack **stack_b);`                                       |
+| **Parameters** | `stack_a`: A pointer to stack A.  
+|                | `stack_b`: A pointer to stack B.                                                                     |
+| **Return**     | None                                                                                                 |
+
+#### **Usage Example:**
+
+```c
+// Initial stack A: 5 -> 8 -> 1(mov=2, orientation=0) -> 3 -> NULL
+rotate_to_finish(&stack_a, &stack_b);
+// After 2 rotations (ra):
+// stack A becomes: 1 -> 3 -> 5 -> 8 -> NULL
+```
+
+#### **Specifics:**
+
+> - Identifies the smallest node using `ft_min()` and rotates it to the top using `mv_node_to_top_a()`.
+
+---
+
+## `back_to_a`
+
+> Moves all nodes from stack B back to stack A, ensuring correct placement:  
+This function moves all nodes from stack B back to stack A in their correct order, using `fit_between()` to determine the proper place for each node and finalizing the sorting process.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `void back_to_a(t_stack **stack_a, t_stack **stack_b);`                                              |
+| **Parameters** | `stack_a`: A pointer to stack A.  
+|                | `stack_b`: A pointer to stack B.                                                                     |
+| **Return**     | None                                                                                                 |
+
+#### **Usage Example:**
+
+```c
+// Initial stack A: 1 -> 9 -> 7 -> NULL
+// Initial stack B: 8 -> 5 -> NULL
+back_to_a(&stack_a, &stack_b);
+// After moving all elements using fit_between():
+// stack A: 5 -> 7 -> 8 -> 9 -> 1 -> NULL
+// The stack is semi-ordered, and by applying one rotation (rra), the stack will become fully ordered.
+```
+
+#### **Specifics:**
+
+> - Moves nodes from stack B to stack A by placing them in their correct positions and then rotating stack A to finish the sorting process.
