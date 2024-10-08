@@ -124,3 +124,9 @@ put_total_mov(src_node, dest_node);
 
 > - If the movement orientation of `src` and `dest` are the same, the total movement is set to the larger of `src->mov` and `dest->mov`.
 > - If the orientations differ, the total movement is the sum of `src->mov` and `dest->mov`.
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Algorithm"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Utils">Next ➡️ </a>
+</p>
