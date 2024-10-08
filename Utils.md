@@ -186,3 +186,7 @@ free_split(split_array);  // Frees the split array and sets the pointer to NULL
 ```
 
 ---
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Markers"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a></p>
