@@ -312,3 +312,9 @@ back_to_a(&stack_a, &stack_b);
 #### **Specifics:**
 
 > - Moves nodes from stack B to stack A by placing them in their correct positions and then rotating stack A to finish the sorting process.
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Operations"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Markers">Next ➡️ </a>
+</p>
