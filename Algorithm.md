@@ -84,3 +84,116 @@ sort_cases(&stack_a);
 
 # Going
 ---
+
+## `return_dest_place`
+
+> Finds the appropriate destination place for a source node within the destination stack:  
+This function determines the best position to insert a node (`src`) from the source stack into the destination stack (`dest`). It scans the destination stack to find a node that fits the correct ordering, considering boundaries and ordering criteria.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `t_stack *return_dest_place(t_stack *src, t_stack **dest);`                                          |
+| **Parameters** | `src`: The source node that needs to be placed in the destination stack.  
+|                | `dest`: A pointer to the destination stack.                                                          |
+| **Return**     | A pointer to the node in the destination stack representing the optimal insertion place.              |
+
+#### **Usage Example:**
+
+```c
+// Initial source node: content = 3
+// Destination stack: 1 -> 5 -> 9 -> NULL
+t_stack *place = return_dest_place(src_node, &stack_b); 
+// The function identifies node with content = 5 as the best place for insertion.
+```
+
+#### **Specifics:**
+
+> - It checks for boundary conditions using `ck_new_min_max()`.
+> - Iterates through the destination stack to find the most suitable insertion point for the source node.
+
+---
+
+## `find_best_case`
+
+> Finds the node with the fewest total movements in the source stack:  
+This function searches the source stack (`src`) and identifies the node that requires the least number of movements to be properly placed in the destination stack.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `t_stack *find_best_case(t_stack **src);`                                                            |
+| **Parameters** | `src`: A pointer to the source stack.                                                                |
+| **Return**     | A pointer to the node with the smallest `total_mov` value, representing the best candidate for the next operation. |
+
+#### **Usage Example:**
+
+```c
+// Initial source stack: 4(total_mov=3) -> 2(total_mov=1) -> 6(total_mov=2) -> NULL
+t_stack *best_case = find_best_case(&stack_a);
+// The function selects node with content = 2 as it has the fewest movements.
+```
+
+#### **Specifics:**
+
+> - Compares the `total_mov` value for each node and selects the one with the minimum value.
+
+---
+
+## `mv_node_to_top_a`
+
+> Moves a node to the top of stack A:  
+This function moves a specified node from stack A to the top, based on its movement orientation (`mov_orientation`). It uses either rotation (`ra()`) or reverse rotation (`rra()`) depending on the required direction.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `void mv_node_to_top_a(t_stack *node_a, t_stack **stack_a);`                                         |
+| **Parameters** | `node_a`: The node from stack A to be moved to the top.  
+|                | `stack_a`: A pointer to stack A.                                                                     |
+| **Return**     | None                                                                                                 |
+
+#### **Usage Example:**
+
+```c
+// Initial stack A: 5 -> 3(mov=1, orientation=0) -> 8 -> 1 -> NULL
+mv_node_to_top_a(node_a, &stack_a);
+// After 2 rotations (ra):
+// stack A becomes: 3 -> 8 -> 1 -> 5 -> NULL
+```
+
+#### **Specifics:**
+
+> - Repeatedly rotates or reverse rotates the stack until the node reaches the top, decreasing the `mov` value with each operation.
+
+---
+
+## `mv_node_to_top_ab`
+
+> Moves two nodes simultaneously to the top of stack A and stack B:  
+This function moves two nodes (`node_a` and `node_b`) from stack A and stack B to the top of their respective stacks, using either double rotation (`rr()`) or double reverse rotation (`rrr()`), depending on their movement orientation.
+
+#### Original Function:
+| **Library**    | None                                                                                                 |
+|:---------------|:----------------------------------------------------------------------------------------------------|
+| **Signature**  | `void mv_node_to_top_ab(t_stack *node_a, t_stack *node_b, t_stack **stack_a, t_stack **stack_b);`    |
+| **Parameters** | `node_a`: The node from stack A to be moved to the top.  
+|                | `node_b`: The node from stack B to be moved to the top.  
+|                | `stack_a`: A pointer to stack A.  
+|                | `stack_b`: A pointer to stack B.                                                                     |
+| **Return**     | None                                                                                                 |
+
+#### **Usage Example:**
+
+```c
+// Initial stack A: 4 -> 6 -> 2(mov=2, orientation=1) -> NULL
+// Initial stack B: 9 -> 7 -> 3(mov=2, orientation=1) -> NULL
+mv_node_to_top_ab(node_a, node_b, &stack_a, &stack_b);
+// After 2 simultaneous reverse rotations (rrr):
+// stack A becomes: 2 -> 4 -> 6 -> NULL
+// stack B becomes: 3 -> 9 -> 7 -> NULL
+```
+
+#### **Specifics:**
+
+> - If both nodes share the same movement orientation, the function performs simultaneous rotations (`rr()` for upward, `rrr()` for downward) to move them to the top of their respective stacks.
