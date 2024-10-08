@@ -31,7 +31,7 @@ int result = pushswap(ac, av); // Executes the sorting process, checking for dup
 
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_PushSwap/wiki/Main"> Previous ⬅️ </a>• 
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Home"> Previous ⬅️ </a>• 
 <a href="#"> Top ⬆️ </a>• 
-<a href="https://github.com/pin3dev/42_PushSwap/wiki/">Next ➡️ </a>
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Operations">Next ➡️ </a>
 </p>
