@@ -58,5 +58,5 @@ Provides a range of helper functions that are used throughout the program to ens
 
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_PushSwap/wiki/main">Next ➡️</a>
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Main">Next ➡️</a>
 </p> 
