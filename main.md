@@ -28,3 +28,10 @@ int result = pushswap(ac, av); // Executes the sorting process, checking for dup
 > - Verifies if the stack is already sorted with `ck_sorted()`. If not, it triggers `sort_cases()` to sort the stack based on its size.
 > - Handles memory cleanup with `free_stack()` whether the sorting succeeds or fails due to errors.
 > - The function ensures robust error handling through `ft_error()` to output appropriate messages when an issue occurs during execution.
+
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Main"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/">Next ➡️ </a>
+</p>
