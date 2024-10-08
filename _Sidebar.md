@@ -1,4 +1,5 @@
 - Intro
   - [[Home]]
     - [[Main]]
+    - [[Operations]]
   - [[Flowcharts]]
