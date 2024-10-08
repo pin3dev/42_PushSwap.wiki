@@ -92,5 +92,5 @@ push(&stack_a, &stack_b);
 <p align="center">
 <a href="https://github.com/pin3dev/42_PushSwap/wiki/Main"> Previous ⬅️ </a>• 
 <a href="#"> Top ⬆️ </a>• 
-<a href="https://github.com/pin3dev/42_PushSwap/wiki/">Next ➡️ </a>
+<a href="https://github.com/pin3dev/42_PushSwap/wiki/Algorithm">Next ➡️ </a>
 </p>
