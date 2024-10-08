@@ -1,5 +1,6 @@
 - Intro
   - [[Home]]
-    - [[Main]]
-    - [[Operations]]
+      - [[Main]]
+      - [[Operations]]
+      - [[Algorithm]]
   - [[Flowcharts]]
